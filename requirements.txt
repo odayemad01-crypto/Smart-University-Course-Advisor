@@ -1,0 +1,9 @@
+# Versions used to train and run the local course-advisor demo.
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.0
+joblib==1.6.0
+matplotlib==3.10.8
+streamlit==1.63.0
+xgboost==3.4.1
